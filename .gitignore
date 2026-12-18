@@ -1,0 +1,7 @@
+.env
+.env*
+!.env.example
+*.pem
+**.key
+app/node_modules
+app/npm-debug.log*
