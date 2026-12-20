@@ -1,7 +1,6 @@
-.env
 .env*
 !.env.example
 *.pem
-**.key
+*.key
 app/node_modules
 app/npm-debug.log*
